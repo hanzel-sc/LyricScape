@@ -1,0 +1,15 @@
+lyricsgenius
+pandas
+tqdm
+nltk
+spacy
+scikit-learn
+textblob
+wordcloud
+matplotlib
+seaborn
+nrclex
+python-dotenv
+scipy
+joblib
+plotly
